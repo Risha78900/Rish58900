@@ -1,5 +1,5 @@
 # Rish58900
-h1 align="center">Hi, I'm Risha 👋</h1>
+>Hi, I'm Risha 👋</h1>
 <h3 align="center">Turning customer problems into clear answers</h3>
 <p align="center">Client Success · Customer Support · SaaS & FinTech</p>
 
